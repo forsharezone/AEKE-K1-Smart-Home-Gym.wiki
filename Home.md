@@ -1,0 +1,3 @@
+Welcome to the AEKE-K1-Smart-Home-Gym wiki!
+
+Transform your home workouts with the [AEKE K1 Smart Home Gym](https://learnwithtravis.com/aeke-k1). This innovative, all-in-one fitness system combines cutting-edge technology with a variety of exercises to offer a personalized workout experience. With smart features that track progress and provide real-time feedback, the AEKE K1 helps you stay motivated and reach your fitness goals faster. Compact and versatile, it’s perfect for home use, delivering a gym-quality workout right at your doorstep!
